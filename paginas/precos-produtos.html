@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cadastre preços e promoções e atualize valores pela Integração Excel.">
+  <title>Como cadastrar e atualizar preços no catálogo · Catálogo Mobile</title>
+  <script src="../assets/central.js"></script>
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../index.html"><img src="../assets/marca.png" alt="Catálogo Mobile"><span>Central de ajuda</span></a>
+    <fieldset class="appearance" aria-label="Tema de leitura">
+      <label><input type="radio" name="tema" value="light" checked><span><i aria-hidden="true">☀</i> Claro</span></label>
+      <label><input type="radio" name="tema" value="night"><span><i aria-hidden="true">☾</i> Escuro</span></label>
+    </fieldset>
+  </header>
+  <div class="layout">
+  <nav class="side" aria-label="Neste artigo">
+    <p class="index-title">Neste artigo</p>
+    <details class="article-index" open><summary>Neste artigo</summary>
+      <div class="index-links"><a href="#cadastro">Cadastrar ou alterar um preço</a>
+<a href="#promocional">Definir uma promoção</a>
+<a href="#excel">Atualizar preços pelo Excel</a>
+<a href="#duvidas">Dúvidas frequentes</a></div>
+    </details>
+  </nav>
+  <main data-guia="precos-produtos"><header>
+  <div class="crumb">PRODUTOS E CATEGORIAS / PREÇOS</div>
+  <h1>Como cadastrar e atualizar preços no catálogo</h1>
+<div class="audio-guia"><span id="titulo-audio">Áudio indisponível</span>
+      <audio controls preload="metadata" aria-labelledby="titulo-audio"></audio></div>
+  <p class="question">Como cadastrar ou alterar o preço de um produto e atualizar vários valores de uma vez?</p>
+  <p class="answer">Você pode cadastrar ou alterar preços e promoções no produto e usar a Integração Excel para atualizar vários valores de uma vez. Confira como editar os campos, enviar a planilha completa como atualização e verificar o resultado.</p>
+</header>
+<aside class="video-guia" aria-label="Vídeo do guia"><p class="index-title">Vídeo do guia</p><video controls playsinline preload="none" aria-label="Vídeo ainda indisponível"></video></aside>
+
+<section id="cadastro">
+  <h2>Cadastrar ou alterar um preço</h2>
+  <ol>
+    <li>Abra <strong>Editar Produtos</strong>. Para cadastrar um item, clique em <strong>Adicionar Produto</strong> e preencha nome, código e categoria. Para alterar um item existente, procure pelo código ou nome e abra o editor do produto.</li>
+    <li>Clique em <strong>Preços e tabelas</strong>. Em <strong>Padrão</strong>, ou no nome que sua empresa deu à tabela principal, preencha o campo <strong>Preço</strong>. Se houver uma tabela manual de <strong>Atacado</strong>, preencha o preço dela na linha correspondente.</li>
+    <li>Clique em <strong>Salvar produto</strong>. Reabra o item para conferir os valores na tabela que você editou.</li>
+  </ol>
+  <p>Para criar preços diferentes para atacado e varejo ou escolher qual tabela usar em um link ou PDF, veja <a href="multiplas-tabelas-preco.html">Como configurar e usar múltiplas tabelas de preço</a>.</p>
+  <figure><a href="../assets/imagens/precos-editor.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/precos-editor.jpg" alt="Editor do produto com os campos de preço da tabela principal e de Atacado"><span class="print-destaque" style="left:10.42%;top:26.43%;width:12.04%;height:10.13%" aria-hidden="true"></span><span class="print-destaque" style="left:3.47%;top:54.63%;width:87.50%;height:39.65%" aria-hidden="true"></span></a><figcaption>Em <strong>Preços e tabelas</strong>, cada tabela manual tem seus próprios campos.</figcaption></figure>
+</section>
+<section id="promocional">
+  <h2>Definir um preço promocional</h2>
+  <p>Em <strong>Sua Empresa → Experiência de compra → Preços</strong>, marque <strong>Habilitar Preço Promocional</strong> e salve. No cadastro do produto, abra <strong>Preços e tabelas</strong> e preencha <strong>Preço Promocional</strong> na tabela desejada. Por exemplo, mantenha <strong>R$ 100,00</strong> em <strong>Preço</strong> e informe <strong>R$ 90,00</strong> em <strong>Preço Promocional</strong>.</p>
+  <p>Se o PDF precisar mostrar o valor da promoção, confira se <strong>Mostrar promoções</strong> está selecionado em <strong>Gerar PDF → Preços e seleção comercial</strong>. A prévia permite comparar o preço exibido com o que foi cadastrado.</p>
+</section>
+<section id="excel">
+  <h2>Alterar preços de vários produtos pelo Excel</h2>
+  <h3>1. Gerar a planilha da conta</h3>
+  <p>Abra <strong>Integração Excel</strong>. Na <strong>Etapa 1</strong>, o campo <strong>Preço</strong> da tabela principal já vem selecionado. Marque também os campos que você precisa editar, como <strong>Preço Promocional</strong> ou o preço de uma tabela adicional. Se a segunda tabela se chamar Atacado, ela pode aparecer como <strong>Preço Atacado (Price2)</strong>. Clique em <strong>Gerar arquivo</strong>.</p>
+  <figure><a href="../assets/imagens/precos-excel.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/precos-excel.jpg" alt="Etapa 1 da Integração Excel, com as opções Preço, Preço Promocional, Preço Atacado e o botão Gerar arquivo"><span class="print-destaque" style="left:33.64%;top:52.97%;width:14.89%;height:8.22%" aria-hidden="true"></span><span class="print-destaque" style="left:1.10%;top:77.63%;width:13.42%;height:16.89%" aria-hidden="true"></span><span class="print-destaque" style="left:66.18%;top:26.94%;width:6.99%;height:8.22%" aria-hidden="true"></span></a><figcaption>Selecione os campos desejados na <strong>Etapa 1</strong> e clique em <strong>Gerar arquivo</strong>.</figcaption></figure>
+  <h3>2. Editar os valores</h3>
+  <p>Na planilha exportada, localize o produto pelo <strong>Código</strong> e edite o preço na coluna da tabela desejada. Para mudar só o preço de atacado, por exemplo, basta editar a coluna de <strong>Atacado</strong> na linha do produto. Depois, envie a <strong>planilha completa</strong>, com todos os campos. Os dados que você deixou como vieram mantêm os valores originais.</p>
+  <p>O campo <strong>Preço</strong> da <strong>Tabela 1</strong> deve ser preenchido. Para deixar um produto sem preço cadastrado nessa tabela, informe <strong>0</strong>. Se você usa mais de uma tabela, veja <a href="multiplas-tabelas-preco.html#valores">o que acontece quando um preço adicional fica vazio ou recebe -1</a>.</p>
+  <h3>3. Enviar como atualização</h3>
+  <ol>
+    <li>Volte à <strong>Integração Excel</strong>. Na <strong>Etapa 2</strong>, clique em <strong>Selecionar arquivo</strong> e escolha o Excel completo que você editou.</li>
+    <li>Em <strong>Escolha a operação</strong>, marque <strong>Atualizar produtos</strong>. Essa operação aplica as alterações aos produtos existentes.</li>
+    <li>Clique em <strong>Enviar arquivo</strong> e aguarde o resultado. Confira o total de produtos atualizados e as mensagens do processamento. Depois, abra alguns dos códigos editados e compare os valores de cada tabela com a planilha.</li>
+  </ol>
+  <figure><a href="../assets/imagens/precos-excel-atualizar.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/precos-excel-atualizar.jpg" alt="Etapa 2 com Selecionar arquivo, Atualizar produtos e Enviar arquivo"><span class="print-destaque" style="left:41.11%;top:38.27%;width:17.41%;height:11.52%" aria-hidden="true"></span><span class="print-destaque" style="left:1.30%;top:74.07%;width:48.70%;height:13.99%" aria-hidden="true"></span><span class="print-destaque" style="left:1.30%;top:88.89%;width:97.59%;height:9.05%" aria-hidden="true"></span></a><figcaption>Selecione <strong>Atualizar produtos</strong> antes de clicar em <strong>Enviar arquivo</strong>.</figcaption></figure>
+</section>
+<section id="duvidas">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>O que conferir se o PDF mostrou outro valor?</summary><p>Verifique a tabela selecionada no PDF, o valor registrado para aquele SKU e a opção <strong>Mostrar promoções</strong>. Se a tabela for automática, confira também o preço da Tabela 1 e a regra aplicada.</p></details>
+  <details><summary>Como atualizar só os preços pelo Excel?</summary><p>Sim. Se você quer atualizar apenas os preços, basta editar os valores desejados e enviar a <strong>planilha completa</strong>, com todos os campos. Na <strong>Etapa 2</strong>, escolha <strong>Atualizar produtos</strong> e clique em <strong>Enviar arquivo</strong>.</p></details>
+</section>
+
+    <nav class="related" aria-label="Outros artigos"><h2>Outros artigos</h2><ul><li><a href="campo-ordem.html">Como definir a ordem dos produtos</a></li>
+<li><a href="exclusao-em-massa.html">Como excluir produtos do catálogo</a></li>
+<li><a href="pdf-produtos-faltando.html">Meu PDF não trouxe todos os produtos. Como ajustar?</a></li>
+<li><a href="pdf-informacoes-extras.html">Como exibir informações extras no catálogo em PDF</a></li>
+<li><a href="catalogo-inteligente-txt.html">Como criar um catálogo inteligente por TXT</a></li>
+<li><a href="ocultar-produtos-sem-estoque.html">Como ocultar produtos sem estoque no catálogo</a></li>
+<li><a href="adicionar-fotos-produtos.html">Como adicionar fotos aos produtos</a></li>
+<li><a href="criar-variacoes-produto.html">Como criar e vincular variações em Editar Produtos</a></li>
+<li><a href="criar-variacoes-produto-excel.html">Como cadastrar variações pelo Excel</a></li>
+<li><a href="excluir-categorias.html">Como excluir uma categoria</a></li>
+<li><a href="multiplas-tabelas-preco.html">Como configurar e usar múltiplas tabelas de preço</a></li>
+<li><a href="desconto-progressivo.html">Como configurar desconto progressivo por quantidade</a></li>
+<li><a href="cadastrar-editar-produto.html">Como cadastrar e editar um produto</a></li>
+<li><a href="integracao-excel-produtos.html">Como cadastrar e atualizar produtos pela Integração Excel</a></li></ul></nav>
+    <footer>Atualizado em 30/11/2026</footer>
+  </main>
+</div>
+</body>
+</html>

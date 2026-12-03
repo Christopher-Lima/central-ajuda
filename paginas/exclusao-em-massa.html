@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Exclua um item pela lixeira ou vários de uma só vez pela Integração Excel.">
+  <title>Como excluir produtos do catálogo · Catálogo Mobile</title>
+  <script src="../assets/central.js"></script>
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../index.html"><img src="../assets/marca.png" alt="Catálogo Mobile"><span>Central de ajuda</span></a>
+    <fieldset class="appearance" aria-label="Tema de leitura">
+      <label><input type="radio" name="tema" value="light" checked><span><i aria-hidden="true">☀</i> Claro</span></label>
+      <label><input type="radio" name="tema" value="night"><span><i aria-hidden="true">☾</i> Escuro</span></label>
+    </fieldset>
+  </header>
+  <div class="layout">
+  <nav class="side" aria-label="Neste artigo">
+    <p class="index-title">Neste artigo</p>
+    <details class="article-index" open><summary>Neste artigo</summary>
+      <div class="index-links"><a href="#individual">Excluir pela lixeira</a>
+<a href="#excel">Excluir pelo Excel</a>
+<a href="#gerar">1. Gerar a planilha</a>
+<a href="#coluna">2. Adicionar a coluna</a>
+<a href="#marcar">3. Marcar os produtos</a>
+<a href="#enviar">4. Enviar a atualização</a>
+<a href="#erp">Se você usa ERP</a></div>
+    </details>
+  </nav>
+  <main data-guia="exclusao-em-massa"><header><div class="crumb">PRODUTOS / EXCLUSÃO</div><h1>Como excluir produtos do catálogo</h1>
+<div class="audio-guia"><span id="titulo-audio">Áudio indisponível</span>
+      <audio controls preload="metadata" aria-labelledby="titulo-audio"></audio></div><p class="question">Como faço para excluir um ou mais produtos do catálogo?</p><p class="answer">Use a lixeira em <strong>Editar Produtos</strong> para excluir um item por vez. Para excluir vários de uma só vez, use a <strong>Integração Excel</strong>.</p><aside class="danger"><strong>A exclusão é definitiva</strong><p>Ao excluir um produto principal, você também exclui todas as suas variações. Se excluir uma variação, o produto principal e as demais variações continuam cadastrados.</p></aside></header>
+<aside class="video-guia" aria-label="Vídeo do guia"><p class="index-title">Vídeo do guia</p><video controls playsinline preload="none" aria-label="Vídeo ainda indisponível"></video></aside>
+
+
+<section id="individual">
+  <h2>Como excluir um item em Editar Produtos</h2>
+  <ol>
+    <li>No menu lateral, abra <strong>Editar Produtos</strong>.</li>
+    <li>Busque pelo código e clique em <strong>Pesquisar</strong>. Confira o código e o nome no resultado.</li>
+    <li>Na coluna <strong>Ações</strong>, clique na lixeira da linha do produto.</li>
+  </ol>
+  <figure><a href="../assets/imagens/produtos-pesquisa-lixeira.png" target="_blank" rel="noopener"><img src="../assets/imagens/produtos-pesquisa-lixeira.png" alt="Resultado da pesquisa em Editar Produtos com a lixeira destacada na linha do produto"></a><figcaption>Confira o nome e o código, depois use a lixeira na coluna Ações.</figcaption></figure>
+  <ol start="4">
+    <li>Na janela <strong>Excluir Produto</strong>, confira o nome do item. Clique em <strong>Confirmar</strong> para excluir ou em <strong>Cancelar</strong> para voltar à lista.</li>
+    <li>Pesquise novamente pelo código para conferir a exclusão.</li>
+  </ol>
+  <figure><a href="../assets/imagens/produtos-dialogo-excluir.png" target="_blank" rel="noopener"><img src="../assets/imagens/produtos-dialogo-excluir.png" alt="Janela Excluir Produto com o nome do item e os botões Cancelar e Confirmar"></a><figcaption>Confira o nome do produto antes de confirmar.</figcaption></figure>
+</section>
+<section id="excel"><h2>Como excluir vários produtos pelo Excel</h2>
+<div class="step" id="gerar"><div class="step-head"><span class="num">1</span><div><h3>Gere a planilha dos produtos</h3><p>Para começar, acesse <strong>Integração Excel</strong> no menu lateral. Na <strong>Etapa 1</strong>, clique em <strong>Gerar arquivo</strong>. O sistema vai baixar a planilha com os produtos cadastrados; é nela que você fará as marcações de exclusão.</p></div></div><figure><a href="../assets/imagens/exclusao-gerar-arquivo.png" target="_blank" aria-label="Ampliar captura da Integração Excel"><img src="../assets/imagens/exclusao-gerar-arquivo.png" alt="Tela real da Integração Excel, com o menu lateral e o botão Gerar arquivo na Etapa 1"></a><figcaption>Na Etapa 1, o botão Gerar arquivo baixa a planilha que será usada neste procedimento. Clique na imagem para ampliar.</figcaption></figure></div>
+<div class="step" id="coluna"><div class="step-head"><span class="num">2</span><div><h3>Adicione a coluna remove</h3><p>Com a planilha aberta no Excel ou Google Sheets, localize a <strong>linha 7</strong>, onde estão os nomes das colunas. Vá até a última coluna do modelo e, na próxima coluna vazia, escreva <code>remove</code>. Esse será o nome da coluna usada para indicar as exclusões, sem substituir nenhuma das colunas existentes.</p></div></div><figure><img src="../assets/imagens/exclusao-coluna-remove.svg" alt="Exemplo de planilha: o cabeçalho remove é acrescentado na linha 7, depois da última coluna do modelo"><figcaption>No exemplo, remove foi acrescentado depois da última coluna do modelo. No seu arquivo, a letra dessa coluna pode ser diferente.</figcaption></figure></div>
+<div class="step" id="marcar"><div class="step-head"><span class="num">3</span><div><h3>Marque os produtos que deseja excluir</h3><p>Agora, escolha os produtos que deseja retirar do catálogo. Na coluna que acabou de criar, escreva <code>remove</code> na mesma linha de cada um deles. Se o produto deve continuar no catálogo, deixe essa coluna <strong>em branco</strong> na linha correspondente.</p></div></div><figure><img src="../assets/imagens/exclusao-marcar-produtos.svg" alt="Exemplo com remove nas linhas 8 e 10 para excluir os modelos A e C; linha 9 vazia para manter o modelo B"><figcaption>Veja a diferença: os modelos A e C receberam a marcação remove, enquanto o modelo B ficou com a célula vazia. As linhas permanecem na planilha; é a marcação que indica o que excluir.</figcaption></figure><p class="step-reminder">Quando terminar as marcações, confira os <strong>nomes e códigos</strong> para ter certeza de que selecionou os produtos certos. Depois, salve a planilha em <strong>.xlsx</strong>, mantendo os demais dados como estavam.</p></div>
+<div class="step" id="enviar"><div class="step-head"><span class="num">4</span><div><h3>Envie como atualização</h3><p>Com o arquivo salvo, volte à <strong>Integração Excel</strong>. Na <strong>Etapa 2</strong>, clique em <strong>Selecionar arquivo</strong> e escolha a planilha que você editou. Como estamos trabalhando com produtos que já existem no catálogo, a operação a usar é <strong>Atualizar produtos</strong>.</p></div></div><figure><a href="../assets/imagens/ordem-04.png" target="_blank" aria-label="Ampliar captura da Etapa 2"><img src="../assets/imagens/ordem-04.png" alt="Tela real da Etapa 2 com Selecionar arquivo, operação Atualizar produtos e Enviar arquivo"></a><figcaption>A opção Atualizar produtos permite processar as marcações feitas na planilha. Clique na imagem para ampliar.</figcaption></figure><p class="step-reminder">Após conferir o arquivo e a operação selecionada, clique em <strong>Enviar arquivo</strong> e aguarde a confirmação do processamento. Em seguida, você pode consultar o catálogo para verificar se os produtos marcados foram removidos.</p></div>
+</section>
+<section id="erp"><div class="section-label">PARA QUEM UTILIZA ERP</div><h2>O que fazer se você usa ERP</h2><p>Se o seu catálogo recebe produtos de um ERP, há um cuidado a mais: excluir um produto do catálogo não impede que a integração envie esses itens novamente. Por isso, é importante considerar como o seu ERP faz esse envio.</p><div class="erp-grid"><div class="erp"><h3>Você escolhe quais produtos enviar</h3><p>Nesse caso, mantenha os produtos excluídos fora da seleção de envio no ERP. Assim, você evita que eles sejam enviados novamente e retornem ao catálogo.</p></div><div class="erp"><h3>O ERP envia todos automaticamente</h3><p>Nesse tipo de integração, os produtos excluídos podem reaparecer em uma próxima sincronização. Para evitar esse retorno, será necessário usar o procedimento específico do seu ERP para impedir o envio desses itens.</p></div></div><p class="hint">Como cada ERP tem seu próprio funcionamento, o procedimento para selecionar ou deixar de enviar produtos pode variar conforme a integração utilizada.</p></section>
+    <nav class="related" aria-label="Outros artigos"><h2>Outros artigos</h2><ul><li><a href="campo-ordem.html">Como definir a ordem dos produtos</a></li>
+<li><a href="pdf-produtos-faltando.html">Meu PDF não trouxe todos os produtos. Como ajustar?</a></li>
+<li><a href="pdf-informacoes-extras.html">Como exibir informações extras no catálogo em PDF</a></li>
+<li><a href="catalogo-inteligente-txt.html">Como criar um catálogo inteligente por TXT</a></li>
+<li><a href="ocultar-produtos-sem-estoque.html">Como ocultar produtos sem estoque no catálogo</a></li>
+<li><a href="adicionar-fotos-produtos.html">Como adicionar fotos aos produtos</a></li>
+<li><a href="criar-variacoes-produto.html">Como criar e vincular variações em Editar Produtos</a></li>
+<li><a href="criar-variacoes-produto-excel.html">Como cadastrar variações pelo Excel</a></li>
+<li><a href="excluir-categorias.html">Como excluir uma categoria</a></li>
+<li><a href="precos-produtos.html">Como cadastrar e atualizar preços no catálogo</a></li>
+<li><a href="multiplas-tabelas-preco.html">Como configurar e usar múltiplas tabelas de preço</a></li>
+<li><a href="desconto-progressivo.html">Como configurar desconto progressivo por quantidade</a></li>
+<li><a href="cadastrar-editar-produto.html">Como cadastrar e editar um produto</a></li>
+<li><a href="integracao-excel-produtos.html">Como cadastrar e atualizar produtos pela Integração Excel</a></li></ul></nav>
+    <footer>Atualizado em 25/11/2026</footer>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<header>
+  <div class="crumb">PRODUTOS E CATEGORIAS / INTEGRAÇÃO EXCEL</div>
+  <h1>Como cadastrar e atualizar produtos pela Integração Excel</h1>
+  <p class="question">Quais opções devo marcar para gerar a planilha e como faço para importar os produtos?</p>
+  <p class="answer">Para cadastrar produtos novos, comece pelo botão <strong>Gerar Modelo</strong>. Para consultar ou editar produtos já cadastrados, escolha as colunas e clique em <strong>Gerar arquivo</strong> na Etapa 1. Na Etapa 2, envie uma planilha para cada operação.</p>
+</header>
+<section id="gerar">
+  <h2>Obter a planilha</h2>
+  <p>Abra <strong>Integração Excel</strong> no menu lateral. Escolha como obter a planilha conforme o que você quer fazer.</p>
+  <h3>Cadastrar produtos novos</h3>
+  <p>Em <strong>Instruções de Uso → Geral</strong>, clique em <strong>Gerar Modelo</strong>. Esse é o caminho recomendado para cadastro porque o arquivo vem com um modelo de exemplo, sem a lista dos produtos que já estão no catálogo. Use o exemplo como referência e envie apenas as linhas dos produtos novos.</p>
+  <figure><a href="../assets/imagens/integracao-excel-captura-modelo.png" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/integracao-excel-captura-modelo.png" alt="Integração Excel com a Etapa 2 à esquerda e Gerar Modelo na coluna direita"><span class="print-destaque" style="left:70.90%;top:66.45%;width:11.34%;height:8.14%" aria-hidden="true"></span></a><figcaption>O botão <strong>Gerar Modelo</strong> fica na coluna de instruções à direita da <strong>Etapa 2</strong>.</figcaption></figure>
+  <p>Se você usar <strong>Gerar arquivo</strong> na Etapa 1 para preparar um cadastro, apague da planilha todas as linhas dos produtos já cadastrados e mantenha os cabeçalhos. Na primeira importação por esse caminho, selecione também a caixa <strong>Descrição</strong>.</p>
+  <h3>Consultar ou atualizar produtos existentes</h3>
+  <p>Use <strong>Gerar arquivo</strong> na <strong>Etapa 1</strong> para baixar os produtos já cadastrados. As caixas em <strong>Colunas do arquivo</strong> determinam quais campos entram na planilha. <strong>Nome do Produto</strong>, <strong>Código</strong>, <strong>Preço</strong> e <strong>Estoque/Sem Estoque</strong> já estão marcados e fazem parte do arquivo. As demais opções acrescentam dados conforme o que você precisa consultar, cadastrar ou atualizar.</p>
+  <p>Marque as colunas desejadas e clique em <strong>Gerar arquivo</strong>.</p>
+  <figure><a href="../assets/imagens/integracao-excel-captura-etapa1.png" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/integracao-excel-captura-etapa1.png" alt="Etapa 1 com as caixas das colunas e o botão Gerar arquivo"><span class="print-destaque" style="left:1.57%;top:20.26%;width:76.09%;height:62.45%" aria-hidden="true"></span><span class="print-destaque" style="left:1.68%;top:83.09%;width:18.52%;height:10.04%" aria-hidden="true"></span></a><figcaption>Marque os campos em <strong>Colunas do arquivo</strong> e clique em <strong>Gerar arquivo</strong>.</figcaption></figure>
+</section>
+<section id="colunas">
+  <h2>Entender o que cada caixa faz</h2>
+  <table>
+    <thead><tr><th scope="col">Caixa na Etapa 1</th><th scope="col">O que a planilha permite consultar ou preencher</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Nome do Produto e Código</th><td>Identificação do item. O <strong>Código</strong> é a referência usada para localizar o produto em uma atualização.</td></tr>
+      <tr><th scope="row">Preço</th><td>Valor da tabela principal.</td></tr>
+      <tr><th scope="row">Estoque/Sem Estoque</th><td>Disponibilidade do produto. Na coluna <code>com_estoque</code>, <code>TRUE</code> indica disponível e <code>FALSE</code> indica indisponível.</td></tr>
+      <tr><th scope="row">Preço Promocional</th><td>Valor da promoção. Veja <a href="precos-produtos.html#promocional">como usar o preço promocional</a>.</td></tr>
+      <tr><th scope="row">Preço de outras tabelas</th><td>Valor de uma tabela adicional. A caixa pode aparecer como <strong>Preço Atacado (Price2)</strong>, por exemplo. O nome das opções depende das tabelas ativas na conta.</td></tr>
+      <tr><th scope="row">EAN</th><td>Número do código de barras. Mantenha os dígitos como texto quando houver zeros à esquerda.</td></tr>
+      <tr><th scope="row">Descrição, Frase adicional e Embalagem</th><td>Detalhes do produto, observação curta e informação sobre como o item é fornecido. Cada caixa corresponde ao seu próprio campo.</td></tr>
+      <tr><th scope="row">Foto</th><td>Exibe na planilha as fotos já cadastradas. A caixa serve para consulta. O cadastro de fotos é feito em um fluxo próprio, descrito no <a href="adicionar-fotos-produtos.html">guia de fotos dos produtos</a>.</td></tr>
+      <tr><th scope="row">Vídeo do produto (YouTube)</th><td>Inclui o campo do link de vídeo do produto.</td></tr>
+      <tr><th scope="row">Ordem</th><td>Posição que você define para organizar os produtos. Veja <a href="campo-ordem.html">como usar a coluna Ordem</a>.</td></tr>
+      <tr><th scope="row">Novidade e Destaque</th><td>Incluem as marcações correspondentes no cadastro do produto.</td></tr>
+      <tr><th scope="row">Tags</th><td>Inclui as etiquetas usadas para organizar e filtrar produtos.</td></tr>
+      <tr><th scope="row">Variações</th><td>Inclui os campos para trabalhar com produtos principais e suas opções. Siga o <a href="criar-variacoes-produto-excel.html">guia de variações pelo Excel</a> para preparar os vínculos.</td></tr>
+      <tr><th scope="row">Estoque</th><td>Inclui o saldo numérico vindo da integração com ERP. Para mudar a disponibilidade sem ERP, use <strong>Estoque/Sem Estoque</strong>.</td></tr>
+      <tr><th scope="row">Permitir sob encomenda</th><td>Use <code>1</code> para permitir ou <code>0</code> para bloquear. Em uma atualização, o campo vazio mantém o valor atual.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Exemplo.</strong> Para atualizar o EAN e a frase adicional de produtos existentes, marque <strong>EAN</strong> e <strong>Frase adicional</strong>. O arquivo vem com as duas colunas e os campos que já fazem parte do modelo. Para consultar preços de atacado, inclua também a caixa da tabela correspondente.</p>
+</section>
+<section id="preencher">
+  <h2>Preencher o arquivo</h2>
+  <p>Abra o arquivo no Excel ou Google Sheets. Mantenha os nomes dos cabeçalhos e a posição da primeira linha de produto do modelo. Se houver uma coluna <strong>ID</strong>, deixe-a em branco nas linhas de cadastro. Para atualizar, identifique o item pelo <strong>Código</strong> e preserve os IDs que já vieram preenchidos no arquivo. Se o código ou o EAN começar com zero, use formato de texto para preservar o número completo.</p>
+  <ul>
+    <li><strong>Para cadastrar.</strong> Prepare um arquivo com as linhas dos produtos novos. Preencha nome, código, categoria e preço conforme o modelo da conta. Use um código próprio para cada produto e marque a disponibilidade na coluna correspondente.</li>
+    <li><strong>Para atualizar.</strong> Mantenha o código dos produtos existentes e edite os campos que deseja atualizar. Envie o arquivo completo com as colunas do modelo que você gerou. Para alterar só o preço, por exemplo, basta editar os valores desejados e manter os demais dados como vieram.</li>
+  </ul>
+  <p>Para informar uma categoria com subcategoria, a tela orienta preencher a coluna <code>category</code> no formato <code>Categoria&gt;&gt;SubCategoria</code>, como <code>Informática&gt;&gt;Mouses</code>. Se o arquivo baixado estiver em <strong>.xls</strong>, salve ou baixe uma cópia em <strong>.xlsx</strong> antes de enviar.</p>
+</section>
+<section id="enviar">
+  <h2>Etapa 2. Enviar a planilha</h2>
+  <p>Na Etapa 2, você informa ao sistema o que fazer com as linhas da planilha. Use um arquivo com apenas os produtos novos para cadastrar e outro com os produtos existentes para atualizar. Nos exemplos abaixo, primeiro vamos cadastrar uma caneca e depois usar o mesmo código para mudar o preço.</p>
+  <h3>Cadastrar um produto novo</h3>
+  <p><strong>1. Preencha o modelo.</strong> Abra o arquivo baixado em Gerar Modelo e substitua a linha de exemplo pelos dados do seu produto. Neste teste, a caneca tem o código QAGUIAS1201EXCEL e custa R$ 24,90. Complete a categoria na planilha e deixe a célula id vazia, pois o produto ainda não tem um ID no catálogo. Salve em .xlsx.</p>
+  <figure><a href="../assets/imagens/integracao-excel-planilha-cadastro.png" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/integracao-excel-planilha-cadastro.png" alt="Trecho da planilha de cadastro com a célula ID vazia destacada"></a><figcaption>No arquivo de cadastro, a célula id fica em branco.</figcaption></figure>
+  <p><strong>2. Envie como cadastro.</strong> Na Etapa 2, clique em Selecionar arquivo e escolha a planilha salva. Confira o nome do arquivo que aparece na tela para evitar enviar outra cópia por engano. Marque <strong>Adicionar produtos</strong>, pois a linha precisa virar um cadastro novo. Aguarde a conferência do arquivo. Se a tela indicar um erro bloqueante, corrija o que ela apontar e selecione novamente a planilha. Quando Enviar arquivo estiver habilitado, clique nele.</p>
+  <figure><a href="../assets/imagens/integracao-excel-captura-cadastro.png" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/integracao-excel-captura-cadastro.png" alt="Etapa 2 com Adicionar produtos selecionado"><span class="print-destaque" style="left:49.89%;top:68.3%;width:48.65%;height:16.83%" aria-hidden="true"></span></a><figcaption>Para cadastrar novos itens, marque Adicionar produtos.</figcaption></figure>
+  <p><strong>3. Acompanhe o cadastro.</strong> A mensagem “Planilha recebida!” confirma que o sistema recebeu o arquivo para processar. Clique em Entendi, vou acompanhar e aguarde “Planilha concluída” na Etapa 2. Confira a quantidade de cadastros feitos. Como o arquivo deste teste tinha uma linha, o resultado esperado era “1 produto adicionado com sucesso”. Depois, você pode procurar o código em Editar Produtos para abrir o cadastro.</p>
+  <h3>Atualizar um produto existente</h3>
+  <p><strong>1. Edite a planilha exportada.</strong> Volte à Etapa 1 e clique em Gerar arquivo para baixar os dados atuais do catálogo. Localize a caneca pelo código QAGUIAS1201EXCEL. O código continua o mesmo porque a atualização é daquele cadastro. Neste exemplo, troque o preço de R$ 24,90 para R$ 29,90. Guarde as demais informações que você pretende manter e salve o arquivo com as colunas do modelo em .xlsx.</p>
+  <figure><a href="../assets/imagens/integracao-excel-planilha-atualizacao.png" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/integracao-excel-planilha-atualizacao.png" alt="Trecho da exportação do mesmo item com o novo preço destacado"></a><figcaption>Na planilha exportada, a célula destacada mostra o novo preço de R$ 29,90.</figcaption></figure>
+  <p><strong>2. Envie como atualização.</strong> Volte à Etapa 2 e clique em Selecionar arquivo. Escolha a versão editada da exportação e confirme o nome que aparece na tela. Marque <strong>Atualizar produtos</strong> para aplicar a mudança ao cadastro existente. Depois da conferência do arquivo, clique em Enviar arquivo.</p>
+  <figure><a href="../assets/imagens/integracao-excel-captura-atualizar.png" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/integracao-excel-captura-atualizar.png" alt="Etapa 2 com Atualizar produtos selecionado"><span class="print-destaque" style="left:1.69%;top:68.3%;width:48.43%;height:16.83%" aria-hidden="true"></span></a><figcaption>Para editar itens existentes, marque Atualizar produtos.</figcaption></figure>
+  <p><strong>3. Confira o novo valor.</strong> Depois de “Planilha recebida!”, aguarde “Planilha concluída”. O sistema mostrou “1 produto atualizado com sucesso”. Para conferir o conteúdo da alteração, abra Editar Produtos, pesquise pelo mesmo código e veja se o campo de preço mostra R$ 29,90. Se a quantidade atualizada for diferente da esperada, leia o resultado antes de reenviar e confira quais linhas realmente precisam de correção.</p>
+</section>
+<section id="conferir">
+  <h2>Conferir o resultado</h2>
+  <p>Leia a mensagem de processamento e confira quantos produtos foram adicionados ou atualizados. Se houver erros, use o código ou a linha indicada para localizar o item na planilha. Depois, abra <strong>Editar Produtos</strong>, pesquise alguns códigos e compare os campos do cadastro com o arquivo enviado.</p>
+</section>
+<section id="duvidas">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>Marcar uma caixa ou baixar a planilha altera o catálogo?</summary><p>Marcar a caixa inclui os dados no arquivo e baixar a planilha permite consultá-los. As alterações no catálogo são feitas pelo envio na <strong>Etapa 2</strong>.</p></details>
+  <details><summary>Posso cadastrar e atualizar no mesmo envio?</summary><p>Faça um envio para os produtos novos e outro para os produtos existentes. Selecione a operação correspondente em cada envio.</p></details>
+  <details><summary>Qual é a diferença entre Gerar arquivo e Exportar inventário técnico?</summary><p>Use <strong>Gerar Modelo</strong> para começar um cadastro e <strong>Gerar arquivo</strong> para consultar ou atualizar produtos existentes. <strong>Exportar inventário técnico</strong> gera um arquivo de análise com identificadores de integração, inclusive de produtos inativos e variações.</p></details>
+  <details><summary>O cliente consegue baixar essa planilha pelo link do catálogo?</summary><p>A exportação da planilha de produtos fica na <strong>Integração Excel</strong> do painel administrativo. O link do catálogo é usado para consultar e selecionar produtos.</p></details>
+</section>

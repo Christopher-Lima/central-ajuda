@@ -1,0 +1,54 @@
+<header>
+  <div class="crumb">PRODUTOS E CATEGORIAS / TABELAS DE PREÇO</div>
+  <h1>Como configurar e usar múltiplas tabelas de preço</h1>
+  <p class="question">Como oferecer preços diferentes para atacado e varejo no mesmo catálogo?</p>
+  <p class="answer">Use tabelas de preço para definir valores diferentes para o mesmo produto. Você pode cadastrar os valores de cada tabela ou calculá-los a partir da Tabela 1. Depois, escolha qual tabela aparece no link online de cada vendedor e quais preços entram no PDF.</p>
+</header>
+<section id="tabelas">
+  <h2>Configurar múltiplas tabelas de preço</h2>
+  <ol>
+    <li>Abra <strong>Sua Empresa → Experiência de compra → Preços</strong>.</li>
+    <li>Marque <strong>Habilitar Multiplas Tabelas de Preço</strong> e clique em <strong>Editar tabelas</strong>.</li>
+    <li>Dê um nome à tabela adicional, como <strong>Atacado</strong>, ative a caixa correspondente e escolha o <strong>Modo de cálculo</strong>. A Tabela 1 fica sempre ativa. As tabelas adicionais disponíveis dependem do plano.</li>
+    <li>Confirme em <strong>Ok</strong> e clique em <strong>Salvar</strong> na página da empresa.</li>
+  </ol>
+  <figure><a href="../assets/imagens/tabelas-ativacao.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/tabelas-ativacao.jpg" alt="Preços e condições comerciais com Habilitar Multiplas Tabelas de Preço e o botão Editar tabelas"><span class="print-destaque" style="left:2.07%;top:80.90%;width:36.46%;height:15.73%" aria-hidden="true"></span></a><figcaption>Em <strong>Sua Empresa → Experiência de compra → Preços</strong>, habilite o recurso e clique em <strong>Editar tabelas</strong>.</figcaption></figure>
+  <figure><a href="../assets/imagens/tabelas-editar.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/tabelas-editar.jpg" alt="Janela Configurar Tabela de Preço com nome, caixa de ativação, modo de cálculo e botão Ok"><span class="print-destaque" style="left:9.72%;top:29.36%;width:22.82%;height:11.05%" aria-hidden="true"></span><span class="print-destaque" style="left:44.05%;top:32.85%;width:16.27%;height:7.56%" aria-hidden="true"></span><span class="print-destaque" style="left:9.72%;top:43.60%;width:23.41%;height:10.76%" aria-hidden="true"></span><span class="print-destaque" style="left:91.67%;top:91.86%;width:7.94%;height:7.56%" aria-hidden="true"></span></a><figcaption>Neste exemplo, a <strong>Tabela 2</strong> se chama <strong>Atacado</strong>, está ativa e usa o modo <strong>Manual</strong>.</figcaption></figure>
+  <h3>Quando usar cada modo</h3>
+  <ul>
+    <li><strong>Manual.</strong> Use quando quiser definir um preço específico de cada item. Preencha os valores em <strong>Editar Produtos → Preços e tabelas</strong> ou nas colunas correspondentes da planilha. Veja <a href="precos-produtos.html#excel">como atualizar preços pelo Excel</a>.</li>
+    <li><strong>Automático (usa Tabela 1).</strong> Use quando quiser aplicar uma regra aos preços da tabela principal. Configure a operação e confira no resumo se o ajuste tem o sinal desejado. Por exemplo, uma regra de <strong>-10%</strong> transforma o preço base de <strong>R$ 100,00</strong> em <strong>R$ 90,00</strong>. Se quiser que a regra também recalcule as promoções da Tabela 1, confira a caixa <strong>Sincronizar preço promocional da Tabela 1</strong>.</li>
+  </ul>
+  <figure><a href="../assets/imagens/tabelas-automatico.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/tabelas-automatico.jpg" alt="Modo automático com os campos Operação e Tipo de valor"><span class="print-destaque" style="left:7.77%;top:42.73%;width:18.28%;height:11.92%" aria-hidden="true"></span><span class="print-destaque" style="left:7.93%;top:58.43%;width:87.86%;height:25.87%" aria-hidden="true"></span></a><figcaption>Ao escolher <strong>Automático (usa Tabela 1)</strong>, o painel abre os campos para configurar o cálculo.</figcaption></figure>
+</section>
+<section id="valores">
+  <h2>Deixar um produto sob consulta ou ocultá-lo</h2>
+  <p>Na planilha, o valor de cada coluna de preço vale para a tabela correspondente. Use estas opções conforme o resultado que você quer para aquele produto.</p>
+  <ul>
+    <li><strong>Sem preço na Tabela 1.</strong> Preencha o campo <strong>Preço</strong> com <strong>0</strong>. A primeira tabela exige um valor no campo.</li>
+    <li><strong>Sob consulta em uma tabela adicional.</strong> Deixe vazio o campo de preço daquela tabela, como <strong>Price2</strong> para a Tabela 2. O produto continua disponível para exibição nessa tabela e, quando exibido, aparece com o preço <strong>Sob consulta</strong>.</li>
+    <li><strong>Invisível em uma tabela.</strong> Informe <strong>-1</strong> no campo de preço daquela tabela. O produto fica oculto no <strong>catálogo online</strong> e no <strong>PDF</strong> quando essa tabela é usada. A regra vale só para aquela tabela. Nas outras, o produto continua disponível conforme a configuração de cada uma.</li>
+  </ul>
+  <p>Por exemplo, se um produto custa <strong>R$ 100,00</strong> na Tabela 1 e você deixa o preço de <strong>Atacado</strong> vazio, ele aparece <strong>Sob consulta</strong> no Atacado. Se você colocar <strong>-1</strong> no preço de Atacado, o item fica invisível no link e no PDF que usam essa tabela. Na Tabela 1, ele continua com o preço de <strong>R$ 100,00</strong>.</p>
+</section>
+<section id="usar">
+  <h2>Escolher a tabela que o público vai usar</h2>
+  <h3>Para um usuário</h3>
+  <p>Abra <strong>Usuários</strong>, clique no nome do vendedor e abra <strong>Opções avançadas</strong>. Em <strong>Tabela de preço</strong>, escolha a tabela e clique em <strong>Salvar</strong>. Os preços dessa tabela são os que aparecem no <strong>link do catálogo online daquele vendedor</strong>. Cada vendedor pode exibir <strong>uma tabela por vez</strong> no próprio link.</p>
+  <p>Por exemplo, o link de um vendedor pode mostrar a tabela <strong>Atacado</strong> e o link de outro, a tabela <strong>Padrão</strong>. Abra o link do vendedor e confira o preço de um produto que tenha valores diferentes nas duas tabelas.</p>
+  <figure><a href="../assets/imagens/tabelas-vendedor-seletor.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/tabelas-vendedor-seletor.jpg" alt="Seletor Tabela de preço habilitado nas opções do vendedor"><span class="print-destaque" style="left:2.01%;top:7.32%;width:85.43%;height:85.37%" aria-hidden="true"></span></a><figcaption>Abra <strong>Tabela de preço</strong> e escolha qual tabela aparece no link online do vendedor.</figcaption></figure>
+  <h3>Para um PDF</h3>
+  <p>Abra <strong>Gerar PDF</strong>. Na área <strong>Categorias do catálogo</strong>, clique em <strong>Tabela de preços</strong>, escolha a tabela principal e clique em <strong>Aplicar tabela</strong>.</p>
+  <figure><a href="../assets/imagens/precos-pdf.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/precos-pdf.jpg" alt="Seletor de tabela do PDF com Padrão e Atacado e o botão Aplicar tabela"><span class="print-destaque" style="left:1.93%;top:38.16%;width:96.14%;height:32.24%" aria-hidden="true"></span><span class="print-destaque" style="left:75.29%;top:79.61%;width:22.01%;height:15.79%" aria-hidden="true"></span></a><figcaption>Escolha a tabela que vai fornecer os preços deste PDF e clique em <strong>Aplicar tabela</strong>.</figcaption></figure>
+  <h3>Exibir dois valores no mesmo PDF</h3>
+  <p>O PDF pode mostrar <strong>até dois valores por produto</strong>, um da tabela principal e outro de uma tabela adicional. Em <strong>Preços e seleção comercial</strong>, abra <strong>Ajustar preços</strong>. No painel <strong>Preços e tabelas</strong>, vá até <strong>Tabela adicional</strong> e marque a segunda tabela. Você também pode buscar por <strong>tabela adicional</strong> no painel.</p>
+  <figure><a href="../assets/imagens/tabelas-abrir-ajustar-precos.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/tabelas-abrir-ajustar-precos.jpg" alt="Seção Preços e seleção comercial com o botão Ajustar preços"><span class="print-destaque" style="left:1.62%;top:79.46%;width:13.69%;height:14.05%" aria-hidden="true"></span></a><figcaption>Em <strong>Preços e seleção comercial</strong>, clique em <strong>Ajustar preços</strong> para abrir o painel com a opção <strong>Tabela adicional</strong>.</figcaption></figure>
+  <p>Clique em <strong>Concluir ajustes</strong> e abra a prévia. Por exemplo, com <strong>Padrão</strong> como principal e <strong>Atacado</strong> como adicional, confira se o produto mostra os dois valores cadastrados nessas tabelas. Em seguida, clique em <strong>Gerar Catálogo</strong>.</p>
+  <figure><a href="../assets/imagens/precos-tabela-adicional-pdf.jpg" target="_blank" rel="noopener" class="print-marcado"><img src="../assets/imagens/precos-tabela-adicional-pdf.jpg" alt="Tabela adicional com caixa de seleção Atacado no painel Preços e tabelas do PDF"><span class="print-destaque" style="left:1.53%;top:10.85%;width:97.22%;height:79.07%" aria-hidden="true"></span></a><figcaption>Em <strong>Tabela adicional</strong>, marque a tabela que fornece o segundo valor de cada produto.</figcaption></figure>
+</section>
+<section id="duvidas">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>Por que o preço de uma tabela aparece bloqueado no produto?</summary><p>Confira se ela está no modo <strong>Automático</strong>. O valor é calculado a partir da Tabela 1 e pode aparecer como somente leitura. Para ajustar o resultado, confira o preço base ou a regra da tabela.</p></details>
+  <details><summary>Por que não consigo escolher outra tabela no cadastro do usuário?</summary><p>Quando o <strong>Desconto progressivo</strong> está ativo, o sistema informa que a tabela do usuário fica travada na <strong>Tabela 1</strong>.</p></details>
+  <details><summary>Posso exibir duas tabelas no link online do vendedor?</summary><p>Cada link de catálogo online exibe <strong>uma única tabela de preço por vendedor</strong>. O link não permite exibir duas tabelas ao mesmo tempo. A exibição de <strong>dois valores por produto</strong> está disponível somente no PDF, em <strong>Gerar PDF → Ajustar preços → Tabela adicional</strong>.</p></details>
+</section>

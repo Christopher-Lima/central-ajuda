@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use um modelo exportado e os IDs do Excel para preparar sua seleção de produtos.">
+  <title>Como criar um catálogo inteligente por TXT · Catálogo Mobile</title>
+  <script src="../assets/central.js"></script>
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../index.html"><img src="../assets/marca.png" alt="Catálogo Mobile"><span>Central de ajuda</span></a>
+    <fieldset class="appearance" aria-label="Tema de leitura">
+      <label><input type="radio" name="tema" value="light" checked><span><i aria-hidden="true">☀</i> Claro</span></label>
+      <label><input type="radio" name="tema" value="night"><span><i aria-hidden="true">☾</i> Escuro</span></label>
+    </fieldset>
+  </header>
+  <div class="layout">
+  <nav class="side" aria-label="Neste artigo">
+    <p class="index-title">Neste artigo</p>
+    <details class="article-index" open><summary>Neste artigo</summary>
+      <div class="index-links"><a href="#entenda">Código e ID</a>
+<a href="#exportar">1. Exportar um modelo</a>
+<a href="#identificar">2. Localizar os IDs</a>
+<a href="#editar">3. Editar o TXT</a>
+<a href="#importar">4. Importar e conferir</a>
+<a href="#conferir">O que conferir</a></div>
+    </details>
+  </nav>
+  <main data-guia="catalogo-inteligente-txt"><header>
+  <div class="crumb">CATÁLOGO INTELIGENTE / IMPORTAÇÃO</div>
+  <h1>Como criar um catálogo inteligente por TXT</h1>
+<div class="audio-guia"><span id="titulo-audio">Áudio indisponível</span>
+      <audio controls preload="metadata" aria-labelledby="titulo-audio"></audio></div>
+  <p class="question">Tenho uma lista de códigos e quero montar um catálogo inteligente com esses produtos. Como preparo o arquivo?</p>
+  <p class="answer">Use um TXT exportado pelo próprio sistema como base e preencha a seleção com os <strong>IDs dos produtos</strong>, encontrados no Excel da sua conta.</p>
+</header>
+<aside class="video-guia" aria-label="Vídeo do guia"><p class="index-title">Vídeo do guia</p><video controls playsinline preload="none" aria-label="Vídeo ainda indisponível"></video></aside>
+
+
+<section id="entenda">
+  <div class="section-label">ANTES DE COMEÇAR</div>
+  <h2>Código e ID são informações diferentes</h2>
+  <p>O <strong>código</strong> identifica o item na sua lista de produtos. Já o <strong>ID</strong> é o identificador interno que o catálogo inteligente usa para localizar esse cadastro.</p>
+  <div class="rule"><div><b>Você recebe o código</b><p>Procura esse código na planilha e confere o nome do produto.</p></div><div><b>O TXT recebe o ID</b><p>O valor da coluna <code>id</code> vai no campo <code>product_id</code>.</p></div></div>
+  <p>Embora termine em <strong>.txt</strong>, o arquivo exportado tem uma estrutura chamada <strong>JSON</strong>: ela guarda o nome do modelo, as configurações, os filtros e a lista de produtos. Uma linha como <code>34,39,254</code> serve como lista de consulta, mas não substitui essa estrutura.</p>
+  <p class="hint">Os produtos precisam estar cadastrados. Use o Excel da mesma conta em que o catálogo será importado: o ID de um produto não deve ser reaproveitado em outra empresa.</p>
+</section>
+
+<section id="exportar">
+  <div class="step-head"><span class="num">1</span><div><h2>Exporte um modelo para usar como base</h2><p>Acesse <strong>Catálogo Inteligente</strong>. Em um modelo já criado, abra <strong>Mais ações</strong> e clique em <strong>Exportar TXT</strong>.</p><span class="path">Menu lateral → Catálogo Inteligente → Mais ações → Exportar TXT</span></div></div>
+  <figure><a href="../assets/imagens/txt-exportar.png" target="_blank" rel="noopener"><img src="../assets/imagens/txt-exportar.png" alt="Menu Mais ações de um modelo, com Exportar TXT destacado em verde"></a><figcaption>Exporte um modelo da sua conta. Clique na imagem para ampliar.</figcaption></figure>
+  <p class="step-reminder">Escolha, de preferência, um modelo com configurações próximas das desejadas. Guarde o arquivo original e edite uma cópia. Se ainda não tiver um modelo, crie e salve um pelo sistema para poder exportá-lo.</p>
+</section>
+
+<section id="identificar">
+  <div class="step-head"><span class="num">2</span><div><h2>Localize os IDs no Excel</h2><p>Vá em <strong>Integração Excel</strong> e clique em <strong>Gerar arquivo</strong>, na <strong>Etapa 1</strong>. Abra a planilha e procure os códigos que deseja incluir.</p></div></div>
+  <figure><a href="../assets/imagens/txt-gerar-excel.png" target="_blank" rel="noopener"><img src="../assets/imagens/txt-gerar-excel.png" alt="Integração Excel, Etapa 1, com o botão Gerar arquivo destacado"></a><figcaption>A planilha exportada permite consultar o código, o nome e o ID de cada produto.</figcaption></figure>
+  <p class="step-reminder">Para cada código, confira o nome e anote o valor da coluna <code>id</code>. No exemplo abaixo, o código <strong>34</strong> corresponde ao ID <strong>2916940</strong>.</p>
+  <figure><img src="../assets/imagens/txt-codigo-id.svg" alt="Exemplo de planilha: código 34 corresponde ao ID 2916940 e código 39 ao ID 3208574"><figcaption>Exemplo ilustrativo com dois produtos. Consulte os IDs reais no Excel da sua conta.</figcaption></figure>
+  <p class="step-reminder">Se um código não aparecer ou estiver em mais de uma linha, confira o cadastro antes de continuar. Para listas grandes, uma busca com <strong>PROCX</strong> pode ajudar a relacionar os códigos aos IDs; revise os resultados não encontrados.</p>
+</section>
+
+<section id="editar">
+  <div class="step-head"><span class="num">3</span><div><h2>Edite o nome e a lista de produtos no TXT</h2><p>Abra a cópia do TXT em um editor de texto, como o <strong>Bloco de Notas</strong>. Altere o valor de <code>name</code>, dentro de <code>catalog_model</code>, para dar um nome ao novo catálogo.</p></div></div>
+  <p class="step-reminder">Depois, localize <code>items</code> e substitua os itens anteriores pelos produtos da sua seleção. Cada produto ocupa um bloco como este:</p>
+  <div class="code-panel"><div class="code-title">Trecho de items · exemplo com dois produtos</div><pre><code>"items": [
+    {
+        "product_id": 2916940,
+        "source": "manual",
+        "position": 1,
+        "price_adjustment_percent": null,
+        "promo_price_override": null,
+        "notes": null
+    },
+    {
+        "product_id": 3208574,
+        "source": "manual",
+        "position": 2,
+        "price_adjustment_percent": null,
+        "promo_price_override": null,
+        "notes": null
+    }
+]</code></pre></div>
+  <div class="sheet"><table><thead><tr><th>Campo</th><th>Como preencher</th></tr></thead><tbody><tr><td><code>product_id</code></td><td>ID copiado do Excel, sem aspas.</td></tr><tr><td><code>source</code></td><td>Use <code>"manual"</code> para os itens escolhidos individualmente.</td></tr><tr><td><code>position</code></td><td>Numere a sequência dos itens: 1, 2, 3 e assim por diante.</td></tr><tr><td>Demais campos do bloco</td><td>No exemplo, <code>null</code> deixa o item sem ajuste individual de preço, preço promocional específico ou observação. As configurações do modelo continuam valendo. <code>null</code> não significa preço zero e não desativa promoções já cadastradas.</td></tr></tbody></table></div>
+  <div class="note"><strong>Observe a vírgula entre os produtos:</strong> o primeiro bloco termina em <code>},</code>. O último termina somente em <code>}</code>, antes do colchete <code>]</code>. Preserve as aspas, chaves e colchetes do arquivo.</div>
+  <p class="step-reminder">O trecho acima mostra apenas <code>items</code>, não o arquivo completo. Mantenha também os demais blocos do TXT exportado, incluindo <code>schema_version</code>, <code>catalog_model</code> e <code>filters</code>. Revise os filtros e as regras de preço herdados do modelo antes de usar a nova seleção.</p>
+</section>
+
+<section id="importar">
+  <div class="step-head"><span class="num">4</span><div><h2>Salve, importe e confira a seleção</h2><p>Salve a cópia com um novo nome, mantendo a extensão <strong>.txt</strong> e a codificação <strong>UTF-8</strong>. Volte a <strong>Catálogo Inteligente</strong>, clique em <strong>Importar TXT</strong>.</p></div></div>
+  <aside class="note"><strong>Revise o TXT antes de selecioná-lo</strong><p>Escolher o arquivo inicia a importação e cria o novo modelo automaticamente.</p></aside>
+  <figure><a href="../assets/imagens/txt-importar.png" target="_blank" rel="noopener"><img src="../assets/imagens/txt-importar.png" alt="Página Catálogo Inteligente com o botão Importar TXT destacado em verde"></a><figcaption>O TXT do modelo é importado em Catálogo Inteligente. Não use a Etapa 2 da Integração Excel para esse arquivo.</figcaption></figure>
+  <p class="step-reminder">Selecione o TXT preparado e aguarde a mensagem <strong>“Modelo importado com sucesso”</strong>. Localize o novo modelo na lista e clique em <strong>Editar</strong> para conferir o nome, a quantidade e os nomes dos produtos, a tabela de preço, os ajustes e os filtros. Uma lista de 20 produtos localizados, por exemplo, deve resultar em 20 itens na seleção.</p>
+  <p class="step-reminder">Confira também os <strong>preços promocionais cadastrados nos produtos</strong>: eles podem aparecer na composição do preço do modelo. Antes de compartilhar ou gerar o PDF, revise os valores exibidos, mesmo quando os ajustes individuais do TXT estiverem como <code>null</code>.</p>
+</section>
+
+<section id="conferir">
+  <div class="section-label">SE ALGO NÃO SAIR COMO ESPERADO</div>
+  <h2>O que conferir</h2>
+  <details><summary>O arquivo não foi aceito</summary><p>Confira se editou uma cópia exportada pelo sistema e preservou a estrutura. Verifique principalmente vírgulas entre os blocos, aspas duplas e o fechamento de chaves e colchetes. Salve como texto simples em UTF-8.</p></details>
+  <details><summary>Faltaram produtos ou apareceu um item diferente</summary><p>Compare cada <code>product_id</code> com a coluna <code>id</code> do Excel da conta atual. Confirme se usou o ID, e não o código comercial, se o produto ainda existe e se os filtros herdados do modelo estão adequados à seleção.</p></details>
+</section>
+
+    <nav class="related" aria-label="Outros artigos"><h2>Outros artigos</h2><ul><li><a href="campo-ordem.html">Como definir a ordem dos produtos</a></li>
+<li><a href="exclusao-em-massa.html">Como excluir produtos do catálogo</a></li>
+<li><a href="pdf-produtos-faltando.html">Meu PDF não trouxe todos os produtos. Como ajustar?</a></li>
+<li><a href="pdf-informacoes-extras.html">Como exibir informações extras no catálogo em PDF</a></li>
+<li><a href="ocultar-produtos-sem-estoque.html">Como ocultar produtos sem estoque no catálogo</a></li>
+<li><a href="adicionar-fotos-produtos.html">Como adicionar fotos aos produtos</a></li>
+<li><a href="criar-variacoes-produto.html">Como criar e vincular variações em Editar Produtos</a></li>
+<li><a href="criar-variacoes-produto-excel.html">Como cadastrar variações pelo Excel</a></li>
+<li><a href="excluir-categorias.html">Como excluir uma categoria</a></li>
+<li><a href="precos-produtos.html">Como cadastrar e atualizar preços no catálogo</a></li>
+<li><a href="multiplas-tabelas-preco.html">Como configurar e usar múltiplas tabelas de preço</a></li>
+<li><a href="desconto-progressivo.html">Como configurar desconto progressivo por quantidade</a></li>
+<li><a href="cadastrar-editar-produto.html">Como cadastrar e editar um produto</a></li>
+<li><a href="integracao-excel-produtos.html">Como cadastrar e atualizar produtos pela Integração Excel</a></li></ul></nav>
+    <footer>Atualizado em 10/11/2026</footer>
+  </main>
+</div>
+</body>
+</html>

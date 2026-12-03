@@ -1,0 +1,524 @@
+{
+  "nome": "Catálogo Mobile",
+  "subtitulo": "Central de ajuda",
+  "idioma": "pt-BR",
+  "artigos": [
+    {
+      "slug": "campo-ordem",
+      "assunto": "Produtos e categorias",
+      "busca": "ordenar organizar mudar posição sequência ordem alfabética itens",
+      "titulo": "Como definir a ordem dos produtos",
+      "resumo": "Escolha a posição dos itens e destaque os produtos que deseja mostrar primeiro.",
+      "atualizado": "25/11/2026",
+      "secoes": [
+        [
+          "funciona",
+          "Como a ordem funciona"
+        ],
+        [
+          "individual",
+          "Organizar um produto"
+        ],
+        [
+          "excel",
+          "Organizar pelo Excel"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ],
+      "miniatura": "ordem-planilha-preenchida.png"
+    },
+    {
+      "slug": "exclusao-em-massa",
+      "assunto": "Produtos e categorias",
+      "busca": "apagar itens remover produtos exclusão em massa",
+      "titulo": "Como excluir produtos do catálogo",
+      "resumo": "Exclua um item pela lixeira ou vários de uma só vez pela Integração Excel.",
+      "atualizado": "25/11/2026",
+      "secoes": [
+        [
+          "individual",
+          "Excluir pela lixeira"
+        ],
+        [
+          "excel",
+          "Excluir pelo Excel"
+        ],
+        [
+          "gerar",
+          "1. Gerar a planilha"
+        ],
+        [
+          "coluna",
+          "2. Adicionar a coluna"
+        ],
+        [
+          "marcar",
+          "3. Marcar os produtos"
+        ],
+        [
+          "enviar",
+          "4. Enviar a atualização"
+        ],
+        [
+          "erp",
+          "Se você usa ERP"
+        ]
+      ],
+      "miniatura": "produtos-dialogo-excluir.png"
+    },
+    {
+      "slug": "pdf-produtos-faltando",
+      "assunto": "Catálogos e PDF",
+      "busca": "pdf faltando itens sumiram não aparece produto sumiu",
+      "titulo": "Meu PDF não trouxe todos os produtos. Como ajustar?",
+      "resumo": "Confira os filtros de estoque e quantidade para incluir os produtos desejados no catálogo em PDF.",
+      "atualizado": "25/11/2026",
+      "secoes": [
+        [
+          "abrir",
+          "1. Abrir os filtros"
+        ],
+        [
+          "estoque",
+          "2. Produtos sem estoque"
+        ],
+        [
+          "quantidade",
+          "3. Quantidade de produtos"
+        ],
+        [
+          "gerar",
+          "4. Gerar novamente"
+        ],
+        [
+          "exemplo",
+          "Exemplo dos dois filtros"
+        ]
+      ],
+      "miniatura": "pdf-filtro-quantidade-tela.png"
+    },
+    {
+      "slug": "pdf-informacoes-extras",
+      "assunto": "Catálogos e PDF",
+      "busca": "gerar pdf mostrar exibir ocultar embalagem quantidade por caixa código referência ean gtin código de barras frase adicional observação",
+      "titulo": "Como exibir informações extras no catálogo em PDF",
+      "resumo": "Confira como mostrar a embalagem, o código do produto, o EAN e uma frase adicional ao gerar o PDF.",
+      "atualizado": "30/11/2026",
+      "secoes": [
+        [
+          "abrir",
+          "Abrir as configurações"
+        ],
+        [
+          "embalagem",
+          "Mostrar a embalagem"
+        ],
+        [
+          "codigos",
+          "Exibir códigos e EAN"
+        ],
+        [
+          "frase",
+          "Adicionar uma frase"
+        ],
+        [
+          "conferir",
+          "Conferir o PDF"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ],
+      "miniatura": "pdf-abrir-filtros.png"
+    },
+    {
+      "slug": "catalogo-inteligente-txt",
+      "assunto": "Catálogos e PDF",
+      "busca": "importar seleção catálogo inteligente arquivo txt",
+      "titulo": "Como criar um catálogo inteligente por TXT",
+      "resumo": "Use um modelo exportado e os IDs do Excel para preparar sua seleção de produtos.",
+      "atualizado": "10/11/2026",
+      "secoes": [
+        [
+          "entenda",
+          "Código e ID"
+        ],
+        [
+          "exportar",
+          "1. Exportar um modelo"
+        ],
+        [
+          "identificar",
+          "2. Localizar os IDs"
+        ],
+        [
+          "editar",
+          "3. Editar o TXT"
+        ],
+        [
+          "importar",
+          "4. Importar e conferir"
+        ],
+        [
+          "conferir",
+          "O que conferir"
+        ]
+      ],
+      "miniatura": "txt-exportar.png"
+    },
+    {
+      "slug": "ocultar-produtos-sem-estoque",
+      "assunto": "Catálogos e PDF",
+      "busca": "esconder itens zerados indisponíveis estoque zero link público",
+      "titulo": "Como ocultar produtos sem estoque no catálogo",
+      "resumo": "Configure as Opções Avançadas de cada vendedor e do usuário cliente para ocultar os itens sem estoque.",
+      "atualizado": "12/11/2026",
+      "secoes": [
+        [
+          "usuarios",
+          "1. Acessar o usuário"
+        ],
+        [
+          "avancadas",
+          "2. Abrir as opções"
+        ],
+        [
+          "ocultar",
+          "3. Ocultar sem estoque"
+        ],
+        [
+          "repetir",
+          "4. Repetir nos usuários"
+        ],
+        [
+          "conferir",
+          "O que conferir"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ],
+      "miniatura": "estoque-opcoes-desktop.png"
+    },
+    {
+      "slug": "adicionar-fotos-produtos",
+      "assunto": "Produtos e categorias",
+      "busca": "trocar foto imagem fotos enviar imagem em lote",
+      "titulo": "Como adicionar fotos aos produtos",
+      "resumo": "Adicione uma foto pelo cadastro ou envie imagens em massa usando os códigos dos produtos.",
+      "atualizado": "25/11/2026",
+      "secoes": [
+        [
+          "individual",
+          "Adicionar a um produto"
+        ],
+        [
+          "lote",
+          "Enviar em massa"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ],
+      "miniatura": "produto-editor-fotos.png"
+    },
+    {
+      "slug": "criar-variacoes-produto",
+      "assunto": "Variações de produtos",
+      "busca": "cor tamanho caixa unidade produto pai filho cadastrar variação",
+      "titulo": "Como criar e vincular variações em Editar Produtos",
+      "resumo": "Crie opções novas no cadastro do produto principal ou vincule itens que já têm código.",
+      "atualizado": "25/11/2026",
+      "secoes": [
+        [
+          "preparar",
+          "Ativar em Sua Empresa"
+        ],
+        [
+          "exemplos",
+          "Escolher os atributos"
+        ],
+        [
+          "cadastro",
+          "Editar Produtos · criar opções"
+        ],
+        [
+          "vincular",
+          "Editar Produtos · vincular itens"
+        ],
+        [
+          "conferir",
+          "Conferir o cadastro"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ],
+      "introducao_compartilhada": "variacoes.html",
+      "miniatura": "variacoes-editor-campos.png"
+    },
+    {
+      "slug": "criar-variacoes-produto-excel",
+      "assunto": "Variações de produtos",
+      "busca": "cor tamanho caixa unidade produto pai filho cadastrar variação planilha",
+      "titulo": "Como cadastrar variações pelo Excel",
+      "resumo": "Escolha o modo simplificado ou completo e acompanhe com exemplos de planilha.",
+      "atualizado": "25/11/2026",
+      "secoes": [
+        [
+          "preparar",
+          "Ativar em Sua Empresa"
+        ],
+        [
+          "exemplos",
+          "Escolher os atributos"
+        ],
+        [
+          "excel",
+          "Integração Excel · escolher o modo"
+        ],
+        [
+          "excel-simplificado",
+          "Excel · modo simplificado"
+        ],
+        [
+          "excel-completo",
+          "Excel · modo completo"
+        ],
+        [
+          "conferir",
+          "Conferir o cadastro"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ],
+      "introducao_compartilhada": "variacoes.html",
+      "miniatura": "variacoes-excel-atributos.png"
+    },
+    {
+      "slug": "excluir-categorias",
+      "assunto": "Produtos e categorias",
+      "busca": "apagar categoria remover categorias",
+      "titulo": "Como excluir uma categoria",
+      "resumo": "Encontre a categoria, confira o nome e confirme a exclusão pelo menu Editar Categorias.",
+      "atualizado": "17/11/2026",
+      "secoes": [
+        [
+          "acessar",
+          "1. Abrir as categorias"
+        ],
+        [
+          "localizar",
+          "2. Localizar e excluir"
+        ],
+        [
+          "confirmar",
+          "3. Confirmar a exclusão"
+        ],
+        [
+          "conferir",
+          "Conferir o resultado"
+        ],
+        [
+          "erp",
+          "Se você usa ERP"
+        ]
+      ],
+      "miniatura": "categorias-dialogo-desktop.png"
+    },
+    {
+      "slug": "precos-produtos",
+      "assunto": "Produtos e categorias",
+      "busca": "montagem de preços preço venda valor produto promoção preço promocional reajuste alterar lote integração excel price2 planilha atualizar produtos",
+      "titulo": "Como cadastrar e atualizar preços no catálogo",
+      "resumo": "Cadastre preços e promoções e atualize valores pela Integração Excel.",
+      "atualizado": "30/11/2026",
+      "miniatura": "precos-editor.jpg",
+      "secoes": [
+        [
+          "cadastro",
+          "Cadastrar ou alterar um preço"
+        ],
+        [
+          "promocional",
+          "Definir uma promoção"
+        ],
+        [
+          "excel",
+          "Atualizar preços pelo Excel"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ]
+    },
+    {
+      "slug": "multiplas-tabelas-preco",
+      "assunto": "Produtos e categorias",
+      "titulo": "Como configurar e usar múltiplas tabelas de preço",
+      "resumo": "Configure tabelas manuais ou automáticas e escolha quais preços aparecem no link do vendedor ou no PDF.",
+      "busca": "múltiplas tabelas preços atacado varejo tabela manual automática tabela adicional vendedor link catálogo online PDF dois valores desconto sob consulta preço vazio ocultar invisível price2",
+      "atualizado": "30/11/2026",
+      "miniatura": "precos-tabela-adicional-pdf.jpg",
+      "secoes": [
+        [
+          "tabelas",
+          "Configurar tabelas de preço"
+        ],
+        [
+          "valores",
+          "Sob consulta e visibilidade"
+        ],
+        [
+          "usar",
+          "Usar uma tabela"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ]
+    },
+    {
+      "slug": "desconto-progressivo",
+      "assunto": "Produtos e categorias",
+      "titulo": "Como configurar desconto progressivo por quantidade",
+      "resumo": "Configure preços por quantidade mínima, preencha faixas em lote e habilite o recurso para o vendedor.",
+      "busca": "desconto progressivo faixas quantidade mínima preço atacado embalagem fechada excel vendedor caixa fechada unidade grande fardo nomes embalagens exceções de venda múltiplos lotes completos",
+      "atualizado": "30/11/2026",
+      "secoes": [
+        [
+          "ativar",
+          "Habilitar o recurso"
+        ],
+        [
+          "faixas",
+          "Configurar as faixas"
+        ],
+        [
+          "caixa",
+          "Vender em caixa fechada"
+        ],
+        [
+          "nomes",
+          "Personalizar nomes das embalagens"
+        ],
+        [
+          "excecoes",
+          "Exceções de quantidade"
+        ],
+        [
+          "lote",
+          "Configurar em lote"
+        ],
+        [
+          "usuario",
+          "Habilitar para o vendedor"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ],
+      "miniatura": "dp-lista.jpg"
+    },
+    {
+      "slug": "cadastrar-editar-produto",
+      "assunto": "Produtos e categorias",
+      "titulo": "Como cadastrar e editar um produto",
+      "resumo": "Cadastre um produto pelo editor, preencha os dados do catálogo e atualize itens já existentes.",
+      "busca": "adicionar cadastrar editar criar produto manual cadastro nome código sku ean gtin preço estoque descrição embalagem imagem fotos",
+      "atualizado": "30/11/2026",
+      "miniatura": "cad-prod-identificacao.jpg",
+      "secoes": [
+        [
+          "abrir",
+          "Abrir o cadastro"
+        ],
+        [
+          "identificacao",
+          "Nome, código e categoria"
+        ],
+        [
+          "preco",
+          "Preço e disponibilidade"
+        ],
+        [
+          "apresentacao",
+          "Informações do produto"
+        ],
+        [
+          "fotos",
+          "Adicionar fotos"
+        ],
+        [
+          "salvar",
+          "Salvar e conferir"
+        ],
+        [
+          "editar",
+          "Editar um produto"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ]
+    },
+    {
+      "slug": "integracao-excel-produtos",
+      "assunto": "Produtos e categorias",
+      "titulo": "Como cadastrar e atualizar produtos pela Integração Excel",
+      "resumo": "Escolha as colunas da planilha e aprenda a exportar, cadastrar e atualizar produtos em lote.",
+      "busca": "integração excel gerar planilha exportar importar arquivo xlsx editar em massa cadastrar adicionar atualizar produtos colunas quadrados caixas opções escolher",
+      "atualizado": "30/11/2026",
+      "miniatura": "integracao-excel-captura-etapa1.png",
+      "secoes": [
+        [
+          "gerar",
+          "Gerar a planilha"
+        ],
+        [
+          "colunas",
+          "O que cada caixa faz"
+        ],
+        [
+          "preencher",
+          "Preencher o arquivo"
+        ],
+        [
+          "enviar",
+          "Enviar a planilha"
+        ],
+        [
+          "conferir",
+          "Conferir o resultado"
+        ],
+        [
+          "duvidas",
+          "Dúvidas frequentes"
+        ]
+      ]
+    }
+  ],
+  "destaques": [
+    "exclusao-em-massa",
+    "adicionar-fotos-produtos",
+    "pdf-produtos-faltando",
+    "criar-variacoes-produto",
+    "criar-variacoes-produto-excel",
+    "campo-ordem",
+    "ocultar-produtos-sem-estoque",
+    "excluir-categorias"
+  ]
+}

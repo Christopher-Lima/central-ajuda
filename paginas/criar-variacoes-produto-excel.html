@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Escolha o modo simplificado ou completo e acompanhe com exemplos de planilha.">
+  <title>Como cadastrar variações pelo Excel · Catálogo Mobile</title>
+  <script src="../assets/central.js"></script>
+  <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../index.html"><img src="../assets/marca.png" alt="Catálogo Mobile"><span>Central de ajuda</span></a>
+    <fieldset class="appearance" aria-label="Tema de leitura">
+      <label><input type="radio" name="tema" value="light" checked><span><i aria-hidden="true">☀</i> Claro</span></label>
+      <label><input type="radio" name="tema" value="night"><span><i aria-hidden="true">☾</i> Escuro</span></label>
+    </fieldset>
+  </header>
+  <div class="layout">
+  <nav class="side" aria-label="Neste artigo">
+    <p class="index-title">Neste artigo</p>
+    <details class="article-index" open><summary>Neste artigo</summary>
+      <div class="index-links"><a href="#preparar">Ativar em Sua Empresa</a>
+<a href="#exemplos">Escolher os atributos</a>
+<a href="#excel">Integração Excel · escolher o modo</a>
+<a href="#excel-simplificado">Excel · modo simplificado</a>
+<a href="#excel-completo">Excel · modo completo</a>
+<a href="#conferir">Conferir o cadastro</a>
+<a href="#duvidas">Dúvidas frequentes</a></div>
+    </details>
+  </nav>
+  <main data-guia="criar-variacoes-produto-excel"><header>
+  <div class="crumb">PRODUTOS / VARIAÇÕES</div>
+  <h1>Como cadastrar variações pelo Excel</h1>
+<div class="audio-guia"><span id="titulo-audio">Áudio indisponível</span>
+      <audio controls preload="metadata" aria-labelledby="titulo-audio"></audio></div>
+  <p class="question">Tenho várias opções para cadastrar de uma vez. Como preparo a planilha de variações?</p>
+  <p class="answer">Use o <strong>modo simplificado</strong> para gerar opções de um único atributo. Use o <strong>modo completo</strong> para vincular itens com códigos próprios ou combinar atributos, como cor e tamanho.</p>
+</header>
+<aside class="video-guia" aria-label="Vídeo do guia"><p class="index-title">Vídeo do guia</p><video controls playsinline preload="none" aria-label="Vídeo ainda indisponível"></video></aside>
+<section id="preparar">
+  <h2>Antes de começar, ative as variações em Sua Empresa</h2>
+  <p>No painel do Catálogo Mobile, clique no ícone de três linhas no canto superior esquerdo e selecione <strong>Sua Empresa</strong> no menu lateral.</p>
+  <figure><a href="../assets/imagens/variacoes-ativar-menu.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-ativar-menu.png" alt="Botão de três linhas e opção Sua Empresa destacados no menu lateral"></a><figcaption>Clique no botão de três linhas no topo e escolha Sua Empresa no menu lateral.</figcaption></figure>
+  <p>Na página <strong>Sua Empresa</strong>, abra a aba <strong>Experiência de compra</strong>. Na linha <strong>Ir para</strong>, clique em <strong>Produtos</strong> para chegar à seção <strong>Produtos e variações</strong>.</p>
+  <figure><a href="../assets/imagens/variacoes-ativar-aba.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-ativar-aba.png" alt="Aba Experiência de compra e atalho Produtos destacados"></a><figcaption>Abra Experiência de compra e clique em Produtos na linha Ir para.</figcaption></figure>
+  <p>Em <strong>Variações do produto</strong>, marque <strong>Habilitar Variações (Função em Beta)</strong> e clique em <strong>Salvar</strong> na barra inferior. Se a opção já estiver marcada, siga para o cadastro.</p>
+  <figure><a href="../assets/imagens/variacoes-ativar-opcao.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-ativar-opcao.png" alt="Caixa Habilitar Variações marcada na seção Produtos e variações"></a><figcaption>Confirme que Habilitar Variações está marcada.</figcaption></figure>
+  <figure><a href="../assets/imagens/variacoes-ativar-salvar.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-ativar-salvar.png" alt="Botão Salvar destacado na barra inferior"></a><figcaption>Se você alterou a configuração, clique em Salvar na barra inferior.</figcaption></figure>
+</section>
+
+<section id="exemplos">
+  <h2>Transforme cada combinação vendida em uma variação</h2>
+  <p>Pense no que o cliente precisa escolher. <strong>Cor</strong> é a pergunta, ou <strong>atributo</strong>. <strong>Azul</strong> é uma resposta, ou <strong>valor</strong>. Cada variação guarda uma resposta por atributo e pode reunir <strong>até três atributos diferentes</strong> no cadastro.</p>
+  <div class="sheet">
+    <table>
+      <thead><tr><th scope="col">O que você vende</th><th scope="col">Opções que viram variações</th></tr></thead>
+      <tbody>
+        <tr><td>Garrafa em duas cores</td><td>Uma com Cor = Azul e outra com Cor = Preta.</td></tr>
+        <tr><td>Camiseta em três tamanhos</td><td>Uma para cada valor de Tamanho, como P, M e G.</td></tr>
+        <tr><td>Camiseta com cor, tamanho e tecido</td><td>Uma para Azul / M / Algodão e outra para Azul / G / Poliéster.</td></tr>
+        <tr><td>Água por unidade ou caixa</td><td>Uma com Embalagem = Unidade e outra com Embalagem = Caixa com 12.</td></tr>
+        <tr><td>Cafeteira avulsa ou com cápsulas</td><td>Uma com Composição = Só a cafeteira e outra com Composição = Cafeteira + 20 cápsulas.</td></tr>
+        <tr><td>Kit de ferramentas em duas versões</td><td>Uma com Versão = Básica (10 peças) e outra com Versão = Avançada (24 peças).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <aside class="note"><strong>Repita o cadastro para cada combinação</strong><p>Se você vende Azul, Preta e Branca, crie três variações com o atributo Cor, cada uma com seu valor. Se uma opção também tiver tamanho ou tecido, preencha um valor para cada um desses atributos na mesma variação. Cadastre apenas as combinações oferecidas.</p></aside>
+</section>
+
+
+<section id="excel">
+  <h2>Gere a planilha da sua conta e escolha o modo</h2>
+  <p>No menu lateral, abra <strong>Integração Excel</strong>. Na <strong>Etapa 1</strong>, marque a caixa <strong>Variações</strong> e clique em <strong>Gerar arquivo</strong>. Abra o arquivo exportado no seu editor de planilhas e preserve os cabeçalhos. Gere uma nova exportação quando mudar de etapa ou iniciar um novo cadastro.</p>
+  <figure><a href="../assets/imagens/variacoes-excel-ativar-coluna.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-excel-ativar-coluna.png" alt="Etapa 1 da Integração Excel com a caixa Variações marcada e o botão Gerar arquivo destacados"></a><figcaption>Marque Variações para incluir as colunas de vínculo no arquivo da sua conta.</figcaption></figure>
+  <p><strong>Modo simplificado.</strong> O pai já está cadastrado. Você informa um único atributo e o sistema cria as opções e os códigos automaticamente ao usar <strong>Atualizar produtos</strong>.</p>
+  <p><strong>Modo completo.</strong> Você define os códigos de cada opção e pode preencher combinações de atributos. O fluxo tem duas partes: primeiro o cadastro dos produtos, depois a atualização que vincula as opções ao pai.</p>
+</section>
+
+<section id="excel-simplificado">
+  <h2>Modo simplificado com apenas um atributo</h2>
+  <p>Use este modo se todas as opções do produto diferem por uma única escolha, como <strong>Cor</strong> ou <strong>Embalagem</strong>. Uma linha do pai pode criar Azul e Preta como duas variações de Cor. Para cruzar Cor com Tamanho na planilha, use o modo completo.</p>
+  <ol>
+    <li>Cadastre e salve o produto principal se ele ainda não existir. Depois, gere um arquivo novo na <strong>Etapa 1</strong> da Integração Excel, como mostrado acima.</li>
+    <li>Na linha dos cabeçalhos, acrescente <code>tipo_de_variacao</code> e <code>variacoes</code> após a última coluna. Localize a linha do pai pelo código.</li>
+    <li>Em <code>tipo_de_variacao</code>, escreva um único atributo, como <code>Cor</code>. Em <code>variacoes</code>, escreva os valores separados por vírgula, como <code>Azul,Preta</code>.</li>
+  </ol>
+  <figure>
+    <a href="../assets/imagens/variacoes-excel-simplificado.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-excel-simplificado.png" alt="Colunas tipo_de_variacao e variacoes acrescentadas após as colunas do modelo do catálogo"></a>
+    <figcaption>As letras das novas colunas dependem da sua exportação. No exemplo, a linha 8 é da camiseta e a linha 9 é da água.</figcaption>
+  </figure>
+  <aside class="danger"><strong>Gere uma planilha nova a cada cadastro</strong><p>Reenviar o arquivo anterior com os mesmos valores duplica as variações que ele já criou. Gere uma nova exportação e preencha as colunas do modo simplificado com os valores que você ainda precisa criar.</p></aside>
+  <ol start="4">
+    <li>Salve como <strong>.xlsx</strong>. Na <strong>Etapa 2</strong>, selecione o arquivo, escolha <strong>Atualizar produtos</strong> e clique em <strong>Enviar arquivo</strong>.</li>
+  </ol>
+  <figure><a href="../assets/imagens/variacoes-excel-etapa2-atualizar.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-excel-etapa2-atualizar.png" alt="Etapa 2 com Selecionar arquivo e Atualizar produtos destacados"></a><figcaption>No modo simplificado, Atualizar produtos gera opções novas para um pai que já existe.</figcaption></figure>
+  <ol start="5"><li>Abra o pai em <strong>Editar Produtos → Ver variações</strong>. Confira os códigos gerados. Abra cada opção para ajustar o preço, o estoque e as fotos conforme necessário.</li>
+  </ol>
+  <figure>
+    <div class="annotated-image">
+      <img src="../assets/imagens/variacoes-resultado-excel-tela.png" alt="Resultado no cadastro com o código gerado, o valor Cor Azul e o botão Editar destacados">
+      <svg class="image-annotation" viewBox="0 0 633 443" aria-hidden="true"><g fill="none" stroke="#a6550d" stroke-width="3"><rect x="337" y="230" width="182" height="29" rx="6"/><rect x="21" y="286" width="80" height="42" rx="6"/><rect x="20" y="363" width="111" height="47" rx="6"/></g></svg>
+    </div>
+    <figcaption>A opção Azul aparece no pai com um código gerado. Use Editar para revisar os dados dessa opção.</figcaption>
+  </figure>
+</section>
+
+<section id="excel-completo">
+  <h2>Modo completo com códigos próprios ou atributos combinados</h2>
+  <p>Escolha este modo quando você quer controlar o código e o preço de cada opção, combinar atributos ou vincular itens que já existem. Se o pai e as opções já estiverem cadastrados, vá para o vínculo.</p>
+
+  <h3>1. Cadastre o pai e as opções como produtos</h3>
+  <ol>
+    <li>Gere a planilha da sua conta com <strong>Variações</strong> marcada. Para os itens novos, preencha uma linha para o produto pai genérico e uma para cada opção. Informe nome, código, preço e os demais dados de cadastro de cada item. Deixe <code>id</code> vazio nas linhas novas.</li>
+    <li>Marque o pai com <code>1</code> em <code>e_variacao_principal</code>. Deixe <code>e_variacao</code>, <code>codigo_produto_principal</code> e os campos de atributos vazios. Nesta primeira planilha, ainda estamos cadastrando os itens.</li>
+  </ol>
+  <figure><a href="../assets/imagens/variacoes-excel-cadastro-inicial.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-excel-cadastro-inicial.png" alt="Modelo exportado com três produtos novos: camiseta esportiva, azul M e preta G. Só a camiseta esportiva está marcada como principal e as colunas de vínculo estão vazias"></a><figcaption>Cadastre CAM-01, CAM-AZ-M e CAM-PT-G no mesmo envio. As opções já têm códigos e preços próprios. O vínculo será enviado depois.</figcaption></figure>
+  <ol start="3">
+    <li>Deixe no arquivo de envio apenas as linhas dos produtos novos e salve em <strong>.xlsx</strong>. Na <strong>Etapa 2</strong>, clique em <strong>Selecionar arquivo</strong>, escolha <strong>Adicionar produtos</strong> e clique em <strong>Enviar arquivo</strong>.</li>
+    <li>Aguarde o processamento e confira em <strong>Editar Produtos</strong> se o pai e os códigos das opções foram cadastrados antes de preparar o vínculo.</li>
+  </ol>
+  <figure><a href="../assets/imagens/variacoes-excel-etapa2-adicionar.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-excel-etapa2-adicionar.png" alt="Etapa 2 com Selecionar arquivo e Adicionar produtos destacados"></a><figcaption>Primeiro envio do modo completo, para cadastrar os itens novos.</figcaption></figure>
+
+  <h3>2. Exporte novamente e vincule as opções ao pai</h3>
+  <ol>
+    <li>Em <strong>Integração Excel → Etapa 1</strong>, marque <strong>Variações</strong> e clique em <strong>Gerar arquivo</strong>. Localize as linhas pelos códigos. Na linha do pai, mantenha <code>1</code> em <code>e_variacao_principal</code>. Se ele já existia com esse campo vazio, preencha-o na linha do próprio pai.</li>
+    <li>Na linha de cada opção, coloque <code>1</code> em <code>e_variacao</code>, deixe <code>e_variacao_principal</code> vazio e informe <code>CAM-01</code> em <code>codigo_produto_principal</code>.</li>
+    <li>Preencha cada par de nome e valor nas colunas exportadas. Para <code>CAM-AZ-M</code>, coloque <code>Cor</code> e <code>Azul</code> em <code>atributo_nome_1</code> e <code>atributo_descricao_1</code>. Em <code>atributo_nome_2</code> e <code>atributo_descricao_2</code>, coloque <code>Tamanho</code> e <code>M</code>. Faça o mesmo na linha <code>CAM-PT-G</code>, com <code>Preta</code> e <code>G</code>.</li>
+  </ol>
+  <figure>
+    <a href="../assets/imagens/variacoes-excel-vincular.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-excel-vincular.png" alt="Planilha de vínculo com duas linhas filhas, ambas apontando para CAM-01, com e_variacao marcado"></a>
+    <figcaption>As linhas das duas opções apontam para CAM-01 e têm 1 em e_variacao. A linha do pai tem 1 apenas em e_variacao_principal.</figcaption>
+  </figure>
+  <figure>
+    <a href="../assets/imagens/variacoes-excel-atributos.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-excel-atributos.png" alt="Continuação das duas linhas anteriores, mostrando Cor e Azul com Tamanho e M, e Cor e Preta com Tamanho e G"></a>
+    <figcaption>Na mesma linha de cada código, preencha os pares de nome e valor. O trecho continua nas colunas de atributos da mesma exportação.</figcaption>
+  </figure>
+  <aside class="note"><strong>Quando a opção tem três atributos</strong><p>Confira os pares de atributo disponíveis no arquivo exportado. Se a planilha trouxer dois pares, conclua o terceiro atributo pelo cadastro da opção em <strong>Editar Produtos</strong>.</p></aside>
+  <ol start="4">
+    <li>Salve como <strong>.xlsx</strong>. Volte à <strong>Etapa 2</strong>, clique em <strong>Selecionar arquivo</strong>, escolha <strong>Atualizar produtos</strong> e clique em <strong>Enviar arquivo</strong>.</li>
+    <li>Abra <code>CAM-01</code> em <strong>Editar Produtos → Ver variações</strong>. Confira se aparecem <code>CAM-AZ-M</code> e <code>CAM-PT-G</code> com os atributos, preços e disponibilidade corretos. Use <strong>Editar</strong> para revisar ou adicionar as fotos de cada opção.</li>
+  </ol>
+  <figure><a href="../assets/imagens/variacoes-excel-etapa2-atualizar.png" target="_blank" rel="noopener"><img src="../assets/imagens/variacoes-excel-etapa2-atualizar.png" alt="Etapa 2 com Atualizar produtos selecionado para enviar os vínculos"></a><figcaption>Segundo envio do modo completo, para atualizar os itens e vincular as opções ao pai.</figcaption></figure>
+</section>
+
+<section id="conferir">
+  <h2>Confira as opções antes de compartilhar o catálogo</h2>
+  <ul>
+    <li>Veja se cada código está no produto principal certo e se há uma opção para cada combinação que você vende.</li>
+    <li>Abra as variações e compare os atributos, preços, fotos e disponibilidade.</li>
+  </ul>
+  <p>Veja também <a href="criar-variacoes-produto.html">Como criar e vincular variações em Editar Produtos</a>.</p>
+</section>
+
+<section id="duvidas">
+  <h2>Dúvidas frequentes</h2>
+  <details><summary>Preciso cadastrar o produto principal antes?</summary><p>Sim. No modo simplificado, o pai precisa existir para que o sistema gere as opções. No modo completo, o pai e os itens de cada combinação precisam estar cadastrados antes da atualização de vínculo.</p></details>
+  <details><summary>Crio uma variação para cada cor ou para cada combinação?</summary><p>Crie uma variação para cada opção vendida. No modo simplificado, <code>Azul,Preta</code> gera duas opções de Cor. No modo completo, Azul/M e Azul/G ocupam duas linhas, cada uma com seu código e os atributos preenchidos.</p></details>
+  <details><summary>Quantos atributos posso usar em uma variação?</summary><p>O modo simplificado aceita um único atributo. No modo completo, use os pares de nome e valor da sua exportação. Se ela trouxer dois pares e você precisar de um terceiro atributo, preencha esse atributo em <strong>Editar Produtos</strong>, que aceita até três.</p></details>
+  <details><summary>Cada opção pode ter preço e fotos próprios?</summary><p>O preço é da opção inteira. Por exemplo, uma unidade pode custar R$ 10,00 e uma caixa com 12 pode custar R$ 108,00. Cada uma tem seu próprio código e pode ter fotos que mostrem exatamente o que o cliente vai receber. No modo completo, use o preço da respectiva linha. Depois da importação, abra as opções em <strong>Editar Produtos</strong> para adicionar ou conferir as fotos e ajustar os preços, se necessário.</p></details>
+  <details><summary>Minha variação não apareceu. O que devo conferir?</summary><p>Confira o resultado do envio na <strong>Etapa 2</strong> e abra o pai em <strong>Ver variações</strong>. No simplificado, confira se preencheu as duas novas colunas na linha do pai. No completo, confira se o item já existia, se o código do pai está correto e se a linha da opção tem <code>1</code> em <code>e_variacao</code>. O envio do vínculo deve ser feito em <strong>Atualizar produtos</strong>.</p></details>
+</section>
+
+    <nav class="related" aria-label="Outros artigos"><h2>Outros artigos</h2><ul><li><a href="campo-ordem.html">Como definir a ordem dos produtos</a></li>
+<li><a href="exclusao-em-massa.html">Como excluir produtos do catálogo</a></li>
+<li><a href="pdf-produtos-faltando.html">Meu PDF não trouxe todos os produtos. Como ajustar?</a></li>
+<li><a href="pdf-informacoes-extras.html">Como exibir informações extras no catálogo em PDF</a></li>
+<li><a href="catalogo-inteligente-txt.html">Como criar um catálogo inteligente por TXT</a></li>
+<li><a href="ocultar-produtos-sem-estoque.html">Como ocultar produtos sem estoque no catálogo</a></li>
+<li><a href="adicionar-fotos-produtos.html">Como adicionar fotos aos produtos</a></li>
+<li><a href="criar-variacoes-produto.html">Como criar e vincular variações em Editar Produtos</a></li>
+<li><a href="excluir-categorias.html">Como excluir uma categoria</a></li>
+<li><a href="precos-produtos.html">Como cadastrar e atualizar preços no catálogo</a></li>
+<li><a href="multiplas-tabelas-preco.html">Como configurar e usar múltiplas tabelas de preço</a></li>
+<li><a href="desconto-progressivo.html">Como configurar desconto progressivo por quantidade</a></li>
+<li><a href="cadastrar-editar-produto.html">Como cadastrar e editar um produto</a></li>
+<li><a href="integracao-excel-produtos.html">Como cadastrar e atualizar produtos pela Integração Excel</a></li></ul></nav>
+    <footer>Atualizado em 25/11/2026</footer>
+  </main>
+</div>
+</body>
+</html>

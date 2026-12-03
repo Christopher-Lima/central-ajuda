@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="$idioma">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$descricao">
+  <title>$titulo · $nome</title>
+  <script src="${prefix}assets/central.js"></script>
+  <link rel="stylesheet" href="${prefix}assets/estilos.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="${prefix}index.html"><img src="${prefix}assets/marca.png" alt="$nome"><span>$central</span></a>
+    <fieldset class="appearance" aria-label="Tema de leitura">
+      <label><input type="radio" name="tema" value="light" checked><span><i aria-hidden="true">☀</i> Claro</span></label>
+      <label><input type="radio" name="tema" value="night"><span><i aria-hidden="true">☾</i> Escuro</span></label>
+    </fieldset>
+  </header>
+  $body
+</body>
+</html>
